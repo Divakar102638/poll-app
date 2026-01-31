@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Secure Polling System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="card">
+  <h2>🔐 Login</h2>
+  <input id="username" placeholder="Username">
+  <input id="password" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+  <p id="loginError" class="error"></p>
+</div>
+
+<!-- POLL LIST -->
+<div id="pollListPage" class="card hidden">
+  <h2>🗳 Active Polls</h2>
+  <ul id="pollList"></ul>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<!-- POLL VIEW -->
+<div id="pollViewPage" class="card hidden">
+  <h2 id="pollQuestion"></h2>
+  <div id="pollOptions"></div>
+  <p id="voteMsg"></p>
+  <button onclick="goBack()">⬅ Back</button>
+</div>
+
+<!-- ADMIN PANEL -->
+<div id="adminPage" class="card hidden">
+  <h2>⚙ Admin Panel</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>User</th>
+        <th>Option</th>
+        <th>Time</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="adminTable"></tbody>
+  </table>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
